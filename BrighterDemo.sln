@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BrighterDemo.Producer", "BrighterDemo.Producer\BrighterDemo.Producer.csproj", "{52BE5BA5-FFF7-44D4-8E84-2DA91AEF30A2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BrighterDemo.Consumer", "BrighterDemo.Consumer\BrighterDemo.Consumer.csproj", "{37041C16-A99A-4DD4-BA99-3B9FB195268B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BrighterDemo.Domain", "BrighterDemo.Domain\BrighterDemo.Domain.csproj", "{F9054F2B-8CDE-43BE-B738-1A616795A661}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{52BE5BA5-FFF7-44D4-8E84-2DA91AEF30A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52BE5BA5-FFF7-44D4-8E84-2DA91AEF30A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52BE5BA5-FFF7-44D4-8E84-2DA91AEF30A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52BE5BA5-FFF7-44D4-8E84-2DA91AEF30A2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{37041C16-A99A-4DD4-BA99-3B9FB195268B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37041C16-A99A-4DD4-BA99-3B9FB195268B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37041C16-A99A-4DD4-BA99-3B9FB195268B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37041C16-A99A-4DD4-BA99-3B9FB195268B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F9054F2B-8CDE-43BE-B738-1A616795A661}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9054F2B-8CDE-43BE-B738-1A616795A661}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9054F2B-8CDE-43BE-B738-1A616795A661}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9054F2B-8CDE-43BE-B738-1A616795A661}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

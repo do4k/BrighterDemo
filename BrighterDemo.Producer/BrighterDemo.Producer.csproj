@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="AutoFixture" Version="4.18.1" />
+      <PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.7" />
+      <PackageReference Include="Paramore.Brighter.Extensions.DependencyInjection" Version="9.9.10" />
+      <PackageReference Include="Paramore.Brighter.MessagingGateway.Kafka" Version="9.9.10" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\BrighterDemo.Domain\BrighterDemo.Domain.csproj" />
+    </ItemGroup>
+
+</Project>
